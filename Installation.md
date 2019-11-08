@@ -1,5 +1,3 @@
-# Installation
-
 ## Overview
 
 There are two different ways to run Metalign: the docker image, or the locally-installed repository. The docker image is **highly recommended** because setting up the libraries in the repository can be tricky, especially if you do not have root privileges. Also please note that Metalign has only been tested on Linux systems. 
