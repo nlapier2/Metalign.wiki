@@ -26,6 +26,8 @@
   
   --dbinfo_in: Location of db_info file. Default is db_info.txt within the directory provided by the "data" positional argument. Generally, do not change this.
 
+  --input_type:  Type of input file (fastq/fasta). Default: try to automatically determine based on file name extension.
+
   --keep_temp_files: Keep intermediate KMC files instead of deleting after this script finishes. Mostly included for debugging purposes.
 
   --length_normalize: Normalize abundances by genome length. For example, if organisms A and B are each hit by an equal amount of reads, but organism A's genome is three times longer, the output abundances when using this flag will be "A 25.0" and "B 75.0" instead of "A 50.0" and "B 50.0".
@@ -87,6 +89,8 @@
 
   --dbinfo DBINFO: Location of db_info file. Default is db_info.txt within the directory provided by the "data" positional argument. Generally, do not change this. Analogous to --dbinfo_in in metalign.py.
 
+  --input_type:  Type of input file (fastq/fasta/sam). Default: try to automatically determine based on file name extension.
+
   --length_normalize: Normalize abundances by genome length. For example, if organisms A and B are each hit by an equal amount of reads, but organism A's genome is three times longer, the output abundances when using this flag will be "A 25.0" and "B 75.0" instead of "A 50.0" and "B 50.0".
 
   --low_mem: Run in low memory mode. More specifically, the abundances of multi-aligned reads are assigned based on global counts of multi-aligned hits to each genome, rather than considering the specific group of genomes each individual read aligns to.
@@ -143,6 +147,8 @@
   --dbinfo_in: Location of db_info file. Default is db_info.txt within the directory provided by the "data" positional argument. Generally, do not change this.
 
   --dbinfo_out: In addition to the subset database, this script also creates a subset of the db_info.txt file; this flag can be used to control where that file is written. The default is subset_db_info.txt within the directory given by the "data" positional argument.
+
+  --input_type:  Type of input file (fastq/fasta). Default: try to automatically determine based on file name extension.
 
   --keep_temp_files: Keep intermediate KMC files instead of deleting after this script finishes. Mostly included for debugging purposes.
 
