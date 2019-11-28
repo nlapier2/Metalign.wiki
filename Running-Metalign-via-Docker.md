@@ -33,10 +33,4 @@ docker run --rm -v /my/directory/:/home/workdir/ metalign Metalign/select_db.py 
 docker run --rm -v /my/directory/:/home/workdir/ metalign Metalign/map_and_profile.py /home/workdir/my_reads.fq /home/workdir/Metalign/data/ --db /home/workdir/cmash_db.fna --output /home/workdir/metalign_results.tsv
 ```
 
-There are other options that can be explored, including modulating the filtering parameters for the pre-filtering stage and the profiling stage, normalizing abundances by genome length, and more. You can see them by running one of the following:
-
-```
-docker run --rm -v /my/directory/:/home/workdir/ metalign Metalign/metalign.py -h
-docker run --rm -v /my/directory/:/home/workdir/ metalign Metalign/select_db.py -h
-docker run --rm -v /my/directory/:/home/workdir/ metalign Metalign/map_and_profile.py -h
-```
+There are other options that can be explored, including modulating the filtering parameters for the pre-filtering stage and the profiling stage, normalizing abundances by genome length, and more. For more details, see the "Command line option descriptions" wiki page.
