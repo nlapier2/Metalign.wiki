@@ -22,10 +22,4 @@ python3 Metalign/select_db.py my_reads.fq Metalign/data/ --db cmash_db.fna
 python3 Metalign/map_and_profile.py my_reads.fq Metalign/data/ --db cmash_db.fna --output metalign_results.tsv
 ```
 
-There are other options that can be explored, including modulating the filtering parameters for the pre-filtering stage and the profiling stage, normalizing abundances by genome length, and more. You can see them by running one of the following:
-
-```
-python3 Metalign/metalign.py -h
-python3 Metalign/select_db.py -h
-python3 Metalign/map_and_profile.py -h
-```
+There are other options that can be explored, including modulating the filtering parameters for the pre-filtering stage and the profiling stage, normalizing abundances by genome length, and more. For more details, see the "Command line option descriptions" wiki page.
