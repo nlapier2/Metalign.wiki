@@ -6,7 +6,11 @@ For the example below, we assume a directory called "/my/directory/" within whic
 
 Metalign comes with a wrapper script called metalign.py that runs both stages of the method. The quick usage is:
 
-`python3 Metalign/metalign.py my_reads.fq Metalign/data/ --output metalign_results.tsv`
+```
+source Metalign/env/bin/activate
+python3 Metalign/metalign.py my_reads.fq Metalign/data/ --output metalign_results.tsv 
+deactivate
+```
 
 For more sensitive or precise results, you can try running this with the "--sensitive" or "--precise" flags added.
 
@@ -18,8 +22,10 @@ You can run the two steps of Metalign (pre-filtering the database, then alignmen
 The most simple case will look something like this:
 
 ```
+source Metalign/env/bin/activate
 python3 Metalign/select_db.py my_reads.fq Metalign/data/ --db cmash_db.fna
 python3 Metalign/map_and_profile.py my_reads.fq Metalign/data/ --db cmash_db.fna --output metalign_results.tsv
+deactivate
 ```
 
 There are other options that can be explored, including modulating the filtering parameters for the pre-filtering stage and the profiling stage, normalizing abundances by genome length, and more. For more details, see the "Command line option descriptions" wiki page.
