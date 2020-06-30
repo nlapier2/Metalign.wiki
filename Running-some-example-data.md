@@ -4,21 +4,15 @@ We include a small example dataset that users can use to test that they have ins
 
 ## Instructions
 
-The instructions below assume your current directory is the example/ directory with the data in it.
+The instructions below assume your current directory is the Metalign repository base directory.
 
 Decompress the data:
 
-` gzip -d mgm4545485.3.050.upload.fna.gz `
+` gzip -d example/mgm4545485.3.050.upload.fna.gz `
 
-Run metalign via docker:
+Run metalign:
 
-` docker run --rm -it -v /path/to/Metalign/:/home/workdir/ nlapier2/metalign Metalign/metalign.py /home/workdir/example/mgm4545485.3.050.upload.fna /home/workdir/data/ --output /home/workdir/example/abundances.tsv `
-
-OR
-
-Run metalign via local repository:
-
-` python3 ../metalign.py mgm4545485.3.050.upload.fna ../data/ `
+` python3 metalign.py example/mgm4545485.3.050.upload.fna data/ `
 
 This should take about 10-15 minutes. Check to make sure that the abundances.tsv file looks reasonable. If you run
 
@@ -27,8 +21,8 @@ This should take about 10-15 minutes. Check to make sure that the abundances.tsv
 you should get results that look roughly like:
 
 ```
-@SampleID:/home/workdir/example/mgm4545485.3.050.upload.fna
-@Version:Metalign-v0.2
+@SampleID:example/mgm4545485.3.050.upload.fna
+@Version:Metalign
 @Ranks: superkingdom|phylum|class|order|family|genus|species|strain
 
 @@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE	_CAMI_genomeID	_CAMI_OTU
