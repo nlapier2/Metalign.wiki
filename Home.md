@@ -27,21 +27,22 @@ Simply run:
 
 ## Local repository version
 
-Run the following from the Metalign repository directory:
-
-```
-git clone https://github.com/lh3/minimap2.git && cd minimap2 && make && cd ..
-git clone https://github.com/refresh-bio/KMC.git  && cd KMC && make && cd ..
-git clone https://github.com/dkoslicki/CMash.git --branch v0.4.0 && cd CMash && pip install --user -r requirements.txt && cd ..
-```
-
-If you have issues with this, consider manually installing minimap2, KMC3, and CMash _in the Metalign repository directory_ using instructions from their respective repositories:
+**Bioconda is the preferred installation method.** However, if you cannot (or do not want to) use bioconda, you can simply manually install minimap2, KMC3, and CMash _in the Metalign repository directory_ using instructions from their respective repositories:
 
 Minimap2: https://github.com/lh3/minimap2/
 
 KMC: https://github.com/refresh-bio/KMC
 
 CMash: https://github.com/dkoslicki/CMash
+
+
+This should look something like this:
+
+```
+git clone https://github.com/lh3/minimap2.git && cd minimap2 && make && cd ..
+git clone https://github.com/refresh-bio/KMC.git  && cd KMC && make && cd ..
+git clone https://github.com/dkoslicki/CMash.git && cd CMash && pip install --user -r requirements.txt && cd ..
+```
 
 
 *** Note: previously, we had a docker version of the package that was mentioned here. We no longer support the docker version, because the bioconda version is simpler to work with and due to docker's issues with running on clusters. However, the docker package is still available for legacy versions. ***
