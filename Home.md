@@ -17,7 +17,7 @@ The last step will take a few hours. The exact time will depend on your internet
 The instructions below are specific to whether you are using Bioconda or the local repo (you can do both if you want).
 
 
-## Docker version
+## Bioconda version
 
 Simply run:
 
@@ -27,11 +27,15 @@ Simply run:
 
 ## Local repository version
 
-Run the following from the repository directory:
+Run the following from the Metalign repository directory:
 
-`./setup_libraries.sh`
+```
+git clone https://github.com/lh3/minimap2.git && cd minimap2 && make && cd ..
+git clone https://github.com/refresh-bio/KMC.git  && cd KMC && make && cd ..
+git clone https://github.com/dkoslicki/CMash.git --branch v0.4.0 && cd CMash && pip install --user -r requirements.txt && cd ..
+```
 
-If you have issues with this, consider manually installing minimap2, KMC3, and CMash _in the Metalign repository_ using instructions from their respective repositories:
+If you have issues with this, consider manually installing minimap2, KMC3, and CMash _in the Metalign repository directory_ using instructions from their respective repositories:
 
 Minimap2: https://github.com/lh3/minimap2/
 
