@@ -21,7 +21,7 @@ The instructions below are specific to whether you are using Bioconda or the loc
 
 Simply run:
 
-`conda install -c bioconda Metalign`
+`conda install -c conda-forge -c bioconda Metalign`
 
 
 
